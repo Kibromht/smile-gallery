@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Smile Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Brand: charcoal bar and coral buttons from the site's top bar */
+  --brand-charcoal: #454545;
+  --brand-coral: #f46456;
+  --brand-coral-hover: #e2503f;
+  --color-bg-page: #ffffff;
+  --color-bg-muted: #f3f3f3;
+  --color-text-default: #000000;
+  --color-text-body: #333333;
+  --color-text-muted: #6b6b6b;
+  --color-text-on-brand: #ffffff;
+  --color-border: #e5e7eb;
+  --color-bg-overlay: rgba(0, 0, 0, 0.55);
+  --color-bg-lightbox: rgba(30, 30, 30, 0.95);
+  --photo-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  --radius-photo: 6px;
+  --radius-btn: 4px;
+  --font: "Titillium Web", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--color-bg-page); color: var(--color-text-body); font: 400 16px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+button, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--brand-coral); outline-offset: 3px; }
+
+/* Header band */
+.banner { background: var(--brand-charcoal); color: var(--color-text-on-brand); text-align: center; padding: 44px 16px 18px; }
+.banner h1 { margin: 0; font: 700 60px/1.1 var(--font); letter-spacing: -0.01em; }
+.dots { display: block; margin-top: 14px; font: 700 14px/1 var(--font); letter-spacing: 1px; }
+
+/* Side menu + content */
+.layout { max-width: 1320px; margin: 0 auto; padding: 0 16px; display: grid; grid-template-columns: 290px minmax(0, 960px); gap: 48px; justify-content: center; }
+.side-menu { position: sticky; top: 24px; align-self: start; padding-top: 36px; display: grid; gap: 8px; }
+.side-menu label { font: 700 18px/1.2 var(--font); color: var(--color-text-default); }
+.side-menu select { width: 100%; appearance: none; -webkit-appearance: none; border: 2px solid var(--brand-coral); border-radius: var(--radius-btn); background: var(--color-bg-page) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f46456' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center / 18px; padding: 10px 40px 10px 14px; font-weight: 600; font-size: 16px; color: var(--color-text-default); cursor: pointer; }
+.side-menu select:hover { background-color: #fff1ef; }
+
+main { padding: 0 0 32px; min-width: 0; }
+.block { padding-top: 36px; }
+.block-head { text-align: center; margin-bottom: 20px; }
+.block-head h2 { margin: 0; font: 700 36px/1.2 var(--font); color: var(--color-text-default); }
+.block-head .dots { margin-top: 8px; color: var(--color-text-default); }
+.case-row { padding: 0 0 32px; }
+.view-list .case-row { padding-top: 28px; }
+.view-list .case-row + .case-row { border-top: 1px solid var(--color-border); }
+.view-main .block + .block { border-top: 1px solid var(--color-border); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.pair.single { grid-template-columns: minmax(0, 448px); justify-content: center; }
+.side { display: grid; justify-items: center; gap: 10px; }
+.photo { width: 100%; aspect-ratio: 3 / 2; padding: 0; border: none; background: none; border-radius: var(--radius-photo); overflow: hidden; box-shadow: var(--photo-shadow); cursor: pointer; }
+.photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 250ms; }
+.photo:hover img { transform: scale(1.02); }
+.btn { border: none; background: var(--brand-coral); color: var(--color-text-on-brand); font: 700 17px/1 var(--font); padding: 15px 34px; border-radius: var(--radius-btn); cursor: pointer; transition: background 150ms; }
+.btn:hover { background: var(--brand-coral-hover); }
+.case-row .line { margin: 20px 0 0; text-align: center; font-size: 20px; color: var(--color-text-default); }
+.steps-link { display: block; margin: 6px auto 0; border: none; background: none; padding: 4px 8px; font-weight: 700; font-size: 17px; color: var(--brand-coral); cursor: pointer; }
+.steps-link:hover { text-decoration: underline; }
+
+.note { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; text-align: center; color: var(--color-text-muted); font-size: 14px; border-top: 1px solid var(--color-border); }
+.note p { margin: 0; }
+.note p + p { margin-top: 6px; }
+
+/* Case pop-up */
+dialog { border: none; padding: 0; background: transparent; color: inherit; max-width: none; max-height: none; }
+dialog::backdrop { background: var(--color-bg-overlay); }
+.case { width: min(1100px, calc(100vw - 48px)); max-height: calc(100vh - 48px); overflow: auto; background: var(--color-bg-page); border-radius: 8px; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3); }
+.case[open] .case-inner { animation: grow 180ms ease-out; }
+@keyframes grow { from { opacity: 0; transform: translateY(8px); } }
+.case-head { position: sticky; top: 0; z-index: 2; background: var(--brand-charcoal); color: var(--color-text-on-brand); display: flex; align-items: center; gap: 16px; padding: 18px 28px; }
+.case-head .grow { flex: 1; text-align: center; padding-left: 44px; }
+.case-head .kind { font-weight: 600; font-size: 15px; opacity: 0.85; }
+.case-head h2 { margin: 2px 0 0; font: 700 30px/1.2 var(--font); }
+.close { width: 44px; height: 44px; border-radius: var(--radius-btn); border: none; background: rgba(255, 255, 255, 0.12); color: #fff; display: grid; place-items: center; cursor: pointer; flex: none; }
+.close:hover { background: rgba(255, 255, 255, 0.24); }
+.close svg { width: 22px; height: 22px; }
+.case-body { padding: 28px 32px 36px; display: grid; gap: 32px; }
+.teeth { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; font-size: 16px; color: var(--color-text-body); }
+.teeth b { color: var(--brand-coral); font-weight: 700; margin-right: 4px; }
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.compare.single { grid-template-columns: minmax(0, 560px); justify-content: center; }
+.compare .side .photo { cursor: zoom-in; }
+.label { background: var(--brand-coral); color: var(--color-text-on-brand); font: 700 17px/1 var(--font); padding: 13px 30px; border-radius: var(--radius-btn); }
+.story { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.beat { background: var(--color-bg-muted); border-radius: var(--radius-photo); padding: 18px 22px; }
+.beat h3 { margin: 0 0 6px; font: 700 15px/1.2 var(--font); text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand-coral); }
+.beat p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--color-text-default); }
+.beat.feel p { font-style: italic; color: var(--color-text-body); }
+.journey h3 { margin: 0 0 18px; text-align: center; font: 700 28px/1.2 var(--font); color: var(--color-text-default); }
+.steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.step { text-align: center; padding: 0; border: none; background: none; cursor: zoom-in; display: grid; gap: 8px; }
+.step .photo { position: relative; cursor: zoom-in; }
+.step .num { position: absolute; top: 8px; left: 8px; min-width: 28px; height: 28px; padding: 0 8px; border-radius: 999px; display: grid; place-items: center; font: 700 14px/1 var(--font); background: var(--brand-coral); color: #fff; }
+.step p { margin: 0; font-size: 15px; line-height: 1.4; color: var(--color-text-body); }
+
+/* Photo viewer */
+.lightbox { width: 100vw; height: 100vh; }
+.lightbox::backdrop { background: var(--color-bg-lightbox); }
+.lb { width: 100vw; height: 100vh; background: var(--color-bg-lightbox); display: grid; grid-template-rows: auto 1fr auto; padding: 24px; gap: 16px; color: #fff; }
+.lb-top { display: flex; align-items: center; gap: 16px; }
+.lb-top .count { font-weight: 600; flex: 1; color: rgba(255, 255, 255, 0.85); }
+.lb-stage { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px; min-height: 0; }
+.lb-stage img { max-width: 100%; max-height: calc(100vh - 180px); margin: 0 auto; border-radius: var(--radius-photo); }
+.lb-caption { text-align: center; font-size: 18px; color: rgba(255, 255, 255, 0.92); }
+.lb .arrow { width: 52px; height: 52px; border-radius: var(--radius-btn); border: none; background: var(--brand-coral); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.lb .arrow:hover { background: var(--brand-coral-hover); }
+.lb .arrow:disabled { background: rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.3); cursor: default; }
+.lb .arrow svg { width: 24px; height: 24px; }
+
+/* Responsive, widest first */
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: 1fr; gap: 0; }
+  .side-menu { position: static; padding-top: 24px; max-width: 420px; width: 100%; justify-self: center; }
+  .story { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .banner { padding: 32px 16px 14px; }
+  .banner h1 { font-size: 40px; }
+  .block-head h2 { font-size: 28px; }
+  .pair, .compare { gap: 12px; }
+  .btn, .label { font-size: 15px; padding: 12px 22px; }
+  .case-row .line { font-size: 18px; }
+  .case { width: 100vw; max-height: 100vh; border-radius: 0; }
+  .case-head { padding: 14px 16px; }
+  .case-head .grow { padding-left: 0; text-align: left; }
+  .case-head h2 { font-size: 22px; }
+  .case-body { padding: 20px 16px 28px; gap: 24px; }
+  .steps { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .lb { padding: 12px; }
+  .lb-stage { grid-template-columns: 1fr; }
+  .lb-stage .arrow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<header class="banner">
+  <h1>Smile Gallery</h1>
+  <span class="dots" aria-hidden="true">.......</span>
+</header>
+
+<div class="layout">
+  <aside class="side-menu">
+    <label for="pick">Treatment</label>
+    <select id="pick"></select>
+  </aside>
+  <main id="view"></main>
+</div>
+
+<footer class="note">
+  <p><b>About the stories.</b> "What it's often like" describes how problems like these typically affect people. These are not the patients' own words.</p>
+  <p><b>Privacy.</b> Eyes and noses are blacked out in every photo that shows a face, and record sheets have been cut down to the mouth photos. Every image carries the Laurel Smile Dentistry copyright mark.</p>
+</footer>
+
+<dialog class="case" id="caseDialog" aria-labelledby="caseTitle"><div class="case-inner" id="caseInner"></div></dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <div class="lb">
+    <div class="lb-top">
+      <span class="count" id="lbCount"></span>
+      <button class="close" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="lb-stage">
+      <button class="arrow" id="lbPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+      <img id="lbImg" alt="">
+      <button class="arrow" id="lbNext" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+    <div class="lb-caption" id="lbCaption"></div>
+  </div>
+</dialog>
+
+<script src="cases.js"></script>
+<script src="website-cases.js"></script>
+<script>
+// Deck cases (with stories and steps) and website sets (before and after only), in one list.
+const deck = window.GALLERY.cases.map(c => ({ ...c, featured: true }));
+const site = window.WEBSITE.cases.map(c => ({ ...c, featured: false }));
+const all = deck.concat(site);
+const byId = Object.fromEntries(all.map(c => [c.id, c]));
+const menu = window.WEBSITE.menu;
+const menuById = Object.fromEntries(menu.map(m => [m.id, m]));
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+const X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+
+// Treatment drop-down: Main first, then every treatment that has cases
+const pick = document.getElementById("pick");
+const options = [{ id: "main", label: "Main" }].concat(menu.filter(m => all.some(c => c.category === m.id)));
+pick.innerHTML = options.map(o => `<option value="${o.id}">${esc(o.label)}</option>`).join("");
+
+function rowHtml(c) {
+  const side = (src, word) => `<div class="side">
+      <button class="photo" data-case="${c.id}" data-side="${word}" aria-label="${word} photo: ${esc(c.title)}"><img src="${esc(src)}" alt="" loading="lazy"></button>
+      <button class="btn" data-case="${c.id}" data-side="${word}">${word}</button>
+    </div>`;
+  return `<article class="case-row">
+    <div class="pair ${c.before ? "" : "single"}">${c.before ? side(c.before, "Before") : ""}${side(c.after, "After")}</div>
+    <p class="line">${esc(c.title)}</p>
+    ${c.featured ? `<button class="steps-link" data-case="${c.id}">See every step &rarr;</button>` : ""}
+  </article>`;
+}
+const head = label => `<div class="block-head"><h2>${esc(label)}</h2><span class="dots" aria-hidden="true">.......</span></div>`;
+
+function render(view) {
+  if (!options.some(o => o.id === view)) view = "main";
+  pick.value = view;
+  const el = document.getElementById("view");
+  if (view === "main") {
+    el.className = "view-main";
+    el.innerHTML = window.WEBSITE.main.filter(id => byId[id]).map(id => {
+      const c = byId[id];
+      return `<section class="block">${head(menuById[c.category].label)}${rowHtml(c)}</section>`;
+    }).join("");
+  } else {
+    el.className = "view-list";
+    const list = all.filter(c => c.category === view);
+    el.innerHTML = `<section class="block">${head(menuById[view].label)}${list.map(rowHtml).join("")}</section>`;
+  }
+}
+function go(view) {
+  history.replaceState(null, "", view === "main" ? location.pathname : "#" + view);
+  render(view);
+  window.scrollTo({ top: 0 });
+}
+pick.addEventListener("change", () => go(pick.value));
+window.addEventListener("hashchange", () => render(location.hash.slice(1) || "main"));
+
+// Clicking a case: deck cases open the step-by-step pop-up, website sets open the photo viewer
+document.getElementById("view").addEventListener("click", e => {
+  const b = e.target.closest("[data-case]"); if (!b) return;
+  const c = byId[b.dataset.case];
+  if (c.featured) openCaseView(c);
+  else openLightbox([{ img: c.before, caption: "Before" }, { img: c.after, caption: "After" }], c.title, b.dataset.side === "After" ? 1 : 0);
+});
+
+function teethHtml(c) {
+  return c.teeth.map(([n, label]) =>
+    `<span><b>${/^\d+$/.test(n) ? "#" + esc(n) : esc(n)}</b>${esc(label)}</span>`).join("");
+}
+
+// Case pop-up
+const dlg = document.getElementById("caseDialog"), inner = document.getElementById("caseInner");
+let openCase = null;
+function openCaseView(c) {
+  openCase = c;
+  const s = c.story;
+  const beats = [
+    ["Before", s.before, ""],
+    ["What it's often like", s.feeling, "feel"],
+    ["What we did", s.treatment, ""],
+    ["After", s.after, ""],
+  ].filter(b => b[1]);
+  const idx = src => c.steps.findIndex(st => st.img === src);
+  const side = (src, word) => `<div class="side">
+      <button class="photo" data-open="${idx(src)}" aria-label="Enlarge the ${word.toLowerCase()} photo"><img src="${esc(src)}" alt="${word} photo"></button>
+      <span class="label">${word}</span>
+    </div>`;
+  inner.innerHTML = `
+    <div class="case-head">
+      <div class="grow">
+        <div class="kind">${esc(menuById[c.category].label)}</div>
+        <h2 id="caseTitle">${esc(c.title)}</h2>
+      </div>
+      <button class="close" data-close aria-label="Close">${X}</button>
+    </div>
+    <div class="case-body">
+      ${c.teeth.length ? `<div class="teeth">${teethHtml(c)}</div>` : ""}
+      <div class="compare ${c.before ? "" : "single"}">
+        ${c.before ? side(c.before, "Before") : ""}${side(c.after, "After")}
+      </div>
+      <div class="story">${beats.map(([h, p, cls]) =>
+        `<div class="beat ${cls}"><h3>${h}</h3><p>${esc(p)}</p></div>`).join("")}</div>
+      <div class="journey">
+        <h3>The journey, step by step</h3>
+        <div class="steps">${c.steps.map((st, i) => `
+          <button class="step" data-open="${i}" aria-label="Photo ${i + 1}: ${esc(st.caption)}">
+            <div class="photo"><span class="num">${i + 1}</span><img src="${esc(st.img)}" alt="" loading="lazy"></div>
+            <p>${esc(st.caption)}</p>
+          </button>`).join("")}</div>
+      </div>
+    </div>`;
+  dlg.showModal();
+  dlg.scrollTop = 0;
+}
+dlg.addEventListener("click", e => {
+  if (e.target === dlg || e.target.closest("[data-close]")) { dlg.close(); return; }
+  const o = e.target.closest("[data-open]"); if (o) openLightbox(openCase.steps, openCase.title, Number(o.dataset.open));
+});
+
+// Photo viewer: next and previous across a set of photos
+const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lbImg");
+let lbList = [], lbTitle = "", lbIndex = 0;
+function showPhoto(i) {
+  lbIndex = Math.max(0, Math.min(lbList.length - 1, i));
+  const st = lbList[lbIndex];
+  lbImg.src = st.img; lbImg.alt = st.caption;
+  document.getElementById("lbCaption").textContent = st.caption;
+  document.getElementById("lbCount").textContent = `${lbTitle} · ${lbIndex + 1} of ${lbList.length}`;
+  document.getElementById("lbPrev").disabled = lbIndex === 0;
+  document.getElementById("lbNext").disabled = lbIndex === lbList.length - 1;
+}
+function openLightbox(list, title, i) { lbList = list; lbTitle = title; showPhoto(i); lb.showModal(); }
+document.getElementById("lbPrev").onclick = () => showPhoto(lbIndex - 1);
+document.getElementById("lbNext").onclick = () => showPhoto(lbIndex + 1);
+document.getElementById("lbClose").onclick = () => lb.close();
+lb.addEventListener("click", e => { if (e.target === lb || e.target.classList.contains("lb-stage")) lb.close(); });
+lb.addEventListener("keydown", e => {
+  if (e.key === "ArrowLeft") showPhoto(lbIndex - 1);
+  if (e.key === "ArrowRight") showPhoto(lbIndex + 1);
+});
+
+render(location.hash.slice(1) || "main");
+</script>
+</body>
+</html>
