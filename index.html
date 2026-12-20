@@ -206,8 +206,6 @@ const options = [{ id: "main", label: "Featured Cases" }].concat(menu.filter(m =
 pick.innerHTML = options.map(o => `<option value="${o.id}">${esc(o.label)}</option>`).join("");
 
 const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-// "Single-tooth implants" -> "Single-Tooth Implants" for the View More button ("All-on-X" keeps its small "on")
-const titleCase = s => s.replace(/(^|[\s-])([a-z])/g, (m, p, ch) => p + ch.toUpperCase()).replace(/-On-/g, "-on-");
 const countIn = cat => all.filter(c => c.category === cat).length;
 function rowHtml(c, showMore) {
   const side = (src, word) => `<div class="side">
@@ -218,8 +216,8 @@ function rowHtml(c, showMore) {
     <div class="pair ${c.before ? "" : "single"}">${c.before ? side(c.before, "Before") : ""}${side(c.after, "After")}</div>
     <p class="line">${esc(c.title)}</p>
     ${c.featured || showMore ? `<div class="actions">
-      ${c.featured ? `<button class="act go-steps" data-case="${c.id}">Click here for Step by Step Process ${ARROW}</button>` : ""}
-      ${showMore ? `<button class="act go-more" data-view="${c.category}">View More ${esc(titleCase(menuById[c.category].label))} ${ARROW}</button>` : ""}
+      ${c.featured ? `<button class="act go-steps" data-case="${c.id}">Click for Step by Step Process ${ARROW}</button>` : ""}
+      ${showMore ? `<button class="act go-more" data-view="${c.category}" aria-label="View more ${esc(menuById[c.category].label)}">View More ${ARROW}</button>` : ""}
     </div>` : ""}
   </article>`;
 }
