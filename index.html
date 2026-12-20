@@ -67,8 +67,13 @@ main { padding: 0 0 32px; min-width: 0; }
 .btn { border: none; background: var(--brand-coral); color: var(--color-text-on-brand); font: 700 17px/1 var(--font); padding: 15px 34px; border-radius: var(--radius-btn); cursor: pointer; transition: background 150ms; }
 .btn:hover { background: var(--brand-coral-hover); }
 .case-row .line { margin: 20px 0 0; text-align: center; font-size: 20px; color: var(--color-text-default); }
-.steps-link { display: block; margin: 6px auto 0; border: none; background: none; padding: 4px 8px; font-weight: 700; font-size: 17px; color: var(--brand-coral); cursor: pointer; }
-.steps-link:hover { text-decoration: underline; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 18px; }
+.act { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 22px; border: 2px solid; border-radius: var(--radius-btn); background: var(--color-bg-page); font: 700 16px/1.2 var(--font); cursor: pointer; transition: background 150ms, color 150ms; }
+.act svg { width: 18px; height: 18px; flex: none; }
+.act.go-steps { border-color: var(--brand-coral); color: var(--brand-coral); }
+.act.go-steps:hover { background: var(--brand-coral); color: var(--color-text-on-brand); }
+.act.go-more { border-color: var(--brand-charcoal); color: var(--brand-charcoal); }
+.act.go-more:hover { background: var(--brand-charcoal); color: var(--color-text-on-brand); }
 
 .note { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; text-align: center; color: var(--color-text-muted); font-size: 14px; border-top: 1px solid var(--color-border); }
 .note p { margin: 0; }
@@ -154,7 +159,7 @@ dialog::backdrop { background: var(--color-bg-overlay); }
 
 <div class="layout">
   <aside class="side-menu">
-    <label for="pick">Treatment</label>
+    <label for="pick">Select Treatment to View</label>
     <select id="pick"></select>
   </aside>
   <main id="view"></main>
@@ -195,12 +200,16 @@ const menuById = Object.fromEntries(menu.map(m => [m.id, m]));
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
 const X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
 
-// Treatment drop-down: Main first, then every treatment that has cases
+// Treatment drop-down: Featured Cases first, then every treatment that has cases
 const pick = document.getElementById("pick");
-const options = [{ id: "main", label: "Main" }].concat(menu.filter(m => all.some(c => c.category === m.id)));
+const options = [{ id: "main", label: "Featured Cases" }].concat(menu.filter(m => all.some(c => c.category === m.id)));
 pick.innerHTML = options.map(o => `<option value="${o.id}">${esc(o.label)}</option>`).join("");
 
-function rowHtml(c) {
+const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+// "Single-tooth implants" -> "Single-Tooth Implants" for the View More button ("All-on-X" keeps its small "on")
+const titleCase = s => s.replace(/(^|[\s-])([a-z])/g, (m, p, ch) => p + ch.toUpperCase()).replace(/-On-/g, "-on-");
+const countIn = cat => all.filter(c => c.category === cat).length;
+function rowHtml(c, showMore) {
   const side = (src, word) => `<div class="side">
       <button class="photo" data-case="${c.id}" data-side="${word}" aria-label="${word} photo: ${esc(c.title)}"><img src="${esc(src)}" alt="" loading="lazy"></button>
       <button class="btn" data-case="${c.id}" data-side="${word}">${word}</button>
@@ -208,7 +217,10 @@ function rowHtml(c) {
   return `<article class="case-row">
     <div class="pair ${c.before ? "" : "single"}">${c.before ? side(c.before, "Before") : ""}${side(c.after, "After")}</div>
     <p class="line">${esc(c.title)}</p>
-    ${c.featured ? `<button class="steps-link" data-case="${c.id}">See every step &rarr;</button>` : ""}
+    ${c.featured || showMore ? `<div class="actions">
+      ${c.featured ? `<button class="act go-steps" data-case="${c.id}">Click here for Step by Step Process ${ARROW}</button>` : ""}
+      ${showMore ? `<button class="act go-more" data-view="${c.category}">View More ${esc(titleCase(menuById[c.category].label))} ${ARROW}</button>` : ""}
+    </div>` : ""}
   </article>`;
 }
 const head = label => `<div class="block-head"><h2>${esc(label)}</h2><span class="dots" aria-hidden="true">.......</span></div>`;
@@ -221,12 +233,12 @@ function render(view) {
     el.className = "view-main";
     el.innerHTML = window.WEBSITE.main.filter(id => byId[id]).map(id => {
       const c = byId[id];
-      return `<section class="block">${head(menuById[c.category].label)}${rowHtml(c)}</section>`;
+      return `<section class="block">${head(menuById[c.category].label)}${rowHtml(c, countIn(c.category) > 1)}</section>`;
     }).join("");
   } else {
     el.className = "view-list";
     const list = all.filter(c => c.category === view);
-    el.innerHTML = `<section class="block">${head(menuById[view].label)}${list.map(rowHtml).join("")}</section>`;
+    el.innerHTML = `<section class="block">${head(menuById[view].label)}${list.map(c => rowHtml(c, false)).join("")}</section>`;
   }
 }
 function go(view) {
@@ -239,6 +251,7 @@ window.addEventListener("hashchange", () => render(location.hash.slice(1) || "ma
 
 // Clicking a case: deck cases open the step-by-step pop-up, website sets open the photo viewer
 document.getElementById("view").addEventListener("click", e => {
+  const v = e.target.closest("[data-view]"); if (v) { go(v.dataset.view); return; }
   const b = e.target.closest("[data-case]"); if (!b) return;
   const c = byId[b.dataset.case];
   if (c.featured) openCaseView(c);
