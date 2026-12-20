@@ -1,0 +1,11 @@
+/* Laurel Smile Gallery: case editor */
+.lsg-photos { display: flex; flex-wrap: wrap; gap: 24px; margin: 16px 0; }
+.lsg-photo-field { display: grid; gap: 6px; width: 260px; }
+.lsg-photo-field .lsg-preview { width: 260px; height: 173px; object-fit: cover; border-radius: 4px; background: #f0f0f1; }
+.lsg-photo-field .lsg-preview[hidden] { display: none; }
+.lsg-steps { margin: 8px 0 12px; padding: 0; list-style: none; display: grid; gap: 8px; }
+.lsg-step { display: grid; grid-template-columns: 28px 90px 1fr auto; align-items: center; gap: 10px; padding: 6px 8px; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 4px; }
+.lsg-step .lsg-num { font-weight: 600; text-align: center; }
+.lsg-step img { width: 90px; height: 60px; object-fit: cover; border-radius: 3px; background: #e0e0e0; }
+.lsg-step-buttons { display: flex; align-items: center; gap: 6px; }
+.lsg-help code { font-size: 14px; }

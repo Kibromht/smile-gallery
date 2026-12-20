@@ -1,0 +1,1313 @@
+{
+ "version": 1,
+ "treatments": [
+  {
+   "slug": "crowns",
+   "name": "Crowns",
+   "order": 1
+  },
+  {
+   "slug": "veneers",
+   "name": "Veneers",
+   "order": 2
+  },
+  {
+   "slug": "bonding",
+   "name": "Bonding",
+   "order": 3
+  },
+  {
+   "slug": "single-tooth-implants",
+   "name": "Single-tooth implants",
+   "order": 4
+  },
+  {
+   "slug": "several-implant-teeth",
+   "name": "Several implant teeth",
+   "order": 5
+  },
+  {
+   "slug": "all-on-x-full-arch-implants",
+   "name": "All-on-X full-arch implants",
+   "order": 6
+  },
+  {
+   "slug": "implant-supported-dentures",
+   "name": "Implant-supported dentures",
+   "order": 7
+  },
+  {
+   "slug": "dentures-and-partials",
+   "name": "Dentures & partials",
+   "order": 8
+  },
+  {
+   "slug": "full-mouth-restoration",
+   "name": "Full-mouth restoration",
+   "order": 9
+  }
+ ],
+ "cases": [
+  {
+   "id": "c01",
+   "treatment": "several-implant-teeth",
+   "title": "Two broken teeth that couldn't be saved",
+   "order": 1,
+   "featured": 9,
+   "teeth": [
+    "#9 upper left front tooth",
+    "#11 upper left eye tooth (canine)"
+   ],
+   "story": {
+    "before": "This patient's upper left front tooth had darkened and cracked down the middle, and the eye tooth two spaces over had broken down almost to the gum. X-rays showed that neither tooth could be saved. The dentist's note on this case reads \"hopeless prognosis\".",
+    "feeling": "A front tooth like this is the first thing people notice. Someone in this position often stops smiling fully in photos, and stops biting into an apple or a sandwich with their front teeth.",
+    "treatment": "Both teeth were taken out and replaced with dental implants. An implant is a small titanium post that acts as a new root. Once the bone had healed around them, two custom crowns were made to match the teeth beside them.",
+    "after": "The finished smile shows no trace of the broken teeth. The patient can bite normally again, and the two new teeth can't decay the way the old ones did."
+   },
+   "before": "c01-01.jpg",
+   "after": "c01-10.jpg",
+   "steps": [
+    {
+     "image": "c01-01.jpg",
+     "caption": "Before: the upper left front tooth is dark and cracked"
+    },
+    {
+     "image": "c01-02.jpg",
+     "caption": "Before: lips held back to show the damage"
+    },
+    {
+     "image": "c01-03.jpg",
+     "caption": "X-ray of the two failing teeth"
+    },
+    {
+     "image": "c01-04.jpg",
+     "caption": "X-ray: the roots could not support a new crown"
+    },
+    {
+     "image": "c01-05.jpg",
+     "caption": "First implant placed"
+    },
+    {
+     "image": "c01-06.jpg",
+     "caption": "Second implant placed"
+    },
+    {
+     "image": "c01-07.jpg",
+     "caption": "Healing: the old teeth are out, implants healing under the gum"
+    },
+    {
+     "image": "c01-08.jpg",
+     "caption": "New crowns fitted"
+    },
+    {
+     "image": "c01-09.jpg",
+     "caption": "X-ray: both implants with their crowns"
+    },
+    {
+     "image": "c01-10.jpg",
+     "caption": "The finished smile"
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "treatment": "single-tooth-implants",
+   "title": "Filling the gap in a restored smile",
+   "order": 1,
+   "featured": 0,
+   "teeth": [
+    "#7 upper right side tooth, next to the front tooth"
+   ],
+   "story": {
+    "before": "The small tooth beside this patient's upper right front tooth was missing. The rest of the front teeth had already been restored with crowns, so the empty space stood out even more.",
+    "feeling": "A gap this close to the front shows every time a person talks or laughs. It's the kind of thing people start covering with a hand.",
+    "treatment": "An implant was placed in the gap and left to heal under a small cap. A metal impression post then recorded its exact position, so the lab could make a crown that lines up with the crowns around it.",
+    "after": "The new tooth blends into the row. Seen from below, it sits in line with its neighbors, so the bite feels even."
+   },
+   "before": "c02-01.jpg",
+   "after": "c02-04.jpg",
+   "steps": [
+    {
+     "image": "c02-01.jpg",
+     "caption": "Before: impression post in the gap"
+    },
+    {
+     "image": "c02-02.jpg",
+     "caption": "From below: the implant under its healing cap"
+    },
+    {
+     "image": "c02-03.jpg",
+     "caption": "From below: the new crown in line with its neighbors"
+    },
+    {
+     "image": "c02-04.jpg",
+     "caption": "The finished front teeth"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "treatment": "single-tooth-implants",
+   "title": "A front tooth broken off at the gum",
+   "order": 2,
+   "featured": 0,
+   "teeth": [
+    "#8 upper right front tooth"
+   ],
+   "story": {
+    "before": "This patient's upper right front tooth had snapped off at the gumline. All that was left was the root and an old gold post from an earlier repair, right in the middle of the smile.",
+    "feeling": "With a front tooth gone, people often stop smiling with their lips apart, and they learn to bite with their side teeth instead.",
+    "treatment": "The broken root was replaced with an implant. Once it had healed, a custom gold post (an abutment) was fitted to it, and a porcelain crown was made to sit over that.",
+    "after": "The change is a single tooth, but it's the one everyone looks at first. The new crown meets the gum cleanly and matches the tooth beside it."
+   },
+   "before": "c03-02.jpg",
+   "after": "c03-07.jpg",
+   "steps": [
+    {
+     "image": "c03-01.jpg",
+     "caption": "Before: the gap shows in a full smile"
+    },
+    {
+     "image": "c03-02.jpg",
+     "caption": "Before: only the root and an old gold post remain"
+    },
+    {
+     "image": "c03-03.jpg",
+     "caption": "Before: teeth together"
+    },
+    {
+     "image": "c03-04.jpg",
+     "caption": "From below: the broken root"
+    },
+    {
+     "image": "c03-05.jpg",
+     "caption": "From below: the implant in place"
+    },
+    {
+     "image": "c03-06.jpg",
+     "caption": "A custom gold post fitted to the implant"
+    },
+    {
+     "image": "c03-07.jpg",
+     "caption": "The finished front tooth"
+    },
+    {
+     "image": "c03-08.jpg",
+     "caption": "Finished: teeth together"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "treatment": "single-tooth-implants",
+   "title": "Replacing a missing front tooth",
+   "order": 3,
+   "featured": 0,
+   "teeth": [
+    "#8 upper right front tooth"
+   ],
+   "story": {
+    "before": "This patient's upper right front tooth had to be replaced. While the implant healed, the gap sat right at the center of the smile.",
+    "feeling": "Even a few months with a gap like this is hard. Most people in this spot avoid photos and keep their lips together when they laugh.",
+    "treatment": "An implant was placed and left to heal under a cap. Then a post was attached and a crown built to match the natural tooth beside it in shape, color and length.",
+    "after": "The two front teeth now read as a matched pair, and the gum has filled in around the new crown."
+   },
+   "before": "c04-01.jpg",
+   "after": "c04-07.jpg",
+   "steps": [
+    {
+     "image": "c04-01.jpg",
+     "caption": "Before: the implant healing under its cap"
+    },
+    {
+     "image": "c04-02.jpg",
+     "caption": "X-ray of the implant"
+    },
+    {
+     "image": "c04-03.jpg",
+     "caption": "Post attached, ready for the crown"
+    },
+    {
+     "image": "c04-04.jpg",
+     "caption": "Crown fitted"
+    },
+    {
+     "image": "c04-05.jpg",
+     "caption": "Seen from behind the front teeth during treatment"
+    },
+    {
+     "image": "c04-06.jpg",
+     "caption": "X-ray: implant with its crown"
+    },
+    {
+     "image": "c04-07.jpg",
+     "caption": "The finished smile"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "treatment": "single-tooth-implants",
+   "title": "A missing front tooth, right in the middle",
+   "order": 4,
+   "featured": 0,
+   "teeth": [
+    "#9 upper left front tooth"
+   ],
+   "story": {
+    "before": "This patient was missing the upper left front tooth, one of the two most visible teeth in the mouth. You can see the gap in a full, relaxed smile.",
+    "feeling": "A gap like this changes how a person smiles, and often how they talk and eat. Biting into food with the front teeth stops being an option.",
+    "treatment": "An implant was placed in the gap. A shade guide was used to match the new crown's color to the tooth beside it, and the crown was attached once the implant had healed.",
+    "after": "The new front tooth matches its partner, and the smile is complete again."
+   },
+   "before": "c05-02.jpg",
+   "after": "c05-09.jpg",
+   "steps": [
+    {
+     "image": "c05-01.jpg",
+     "caption": "Before: the gap shows in every smile"
+    },
+    {
+     "image": "c05-02.jpg",
+     "caption": "Before: the upper left front tooth is missing"
+    },
+    {
+     "image": "c05-03.jpg",
+     "caption": "Before: close-up of the gap"
+    },
+    {
+     "image": "c05-04.jpg",
+     "caption": "Impression post on the implant"
+    },
+    {
+     "image": "c05-05.jpg",
+     "caption": "Matching the color with a shade guide"
+    },
+    {
+     "image": "c05-06.jpg",
+     "caption": "X-ray during treatment"
+    },
+    {
+     "image": "c05-07.jpg",
+     "caption": "X-ray: implant with its crown"
+    },
+    {
+     "image": "c05-08.jpg",
+     "caption": "Finished: teeth together"
+    },
+    {
+     "image": "c05-09.jpg",
+     "caption": "Finished: close-up"
+    },
+    {
+     "image": "c05-10.jpg",
+     "caption": "The finished smile"
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "treatment": "single-tooth-implants",
+   "title": "Replacing a tooth that had already been repaired",
+   "order": 5,
+   "featured": 4,
+   "teeth": [
+    "#9 upper left front tooth"
+   ],
+   "story": {
+    "before": "This patient's upper left front tooth had been treated before, with a root canal and a crown, as the X-ray shows. When that repair could no longer hold, the tooth had to come out.",
+    "feeling": "Losing a front tooth after already paying to save it is frustrating, and the gap appears right where people look.",
+    "treatment": "The tooth was removed and an implant placed. A temporary crown shaped the gum while it healed. Then a custom gold post and a final crown were fitted.",
+    "after": "Two weeks after the final crown went in, the gum had settled around it and the two front teeth look like a pair again."
+   },
+   "before": "c06-02.jpg",
+   "after": "c06-09.jpg",
+   "steps": [
+    {
+     "image": "c06-01.jpg",
+     "caption": "Before: X-ray of the old, previously treated tooth"
+    },
+    {
+     "image": "c06-02.jpg",
+     "caption": "The tooth removed"
+    },
+    {
+     "image": "c06-03.jpg",
+     "caption": "From below: implant with its healing cap"
+    },
+    {
+     "image": "c06-04.jpg",
+     "caption": "Temporary crown, shaping the gum"
+    },
+    {
+     "image": "c06-05.jpg",
+     "caption": "From below: the temporary crown"
+    },
+    {
+     "image": "c06-06.jpg",
+     "caption": "X-ray of the implant"
+    },
+    {
+     "image": "c06-07.jpg",
+     "caption": "Temporary crown, teeth together"
+    },
+    {
+     "image": "c06-08.jpg",
+     "caption": "Custom gold post on the implant"
+    },
+    {
+     "image": "c06-09.jpg",
+     "caption": "The final crown"
+    },
+    {
+     "image": "c06-10.jpg",
+     "caption": "Two weeks later"
+    },
+    {
+     "image": "c06-11.jpg",
+     "caption": "From below, two weeks later"
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "treatment": "several-implant-teeth",
+   "title": "Three teeth missing since childhood",
+   "order": 2,
+   "featured": 0,
+   "teeth": [
+    "#9 upper left front tooth",
+    "#10 upper left side tooth",
+    "#11 upper left eye tooth (canine)"
+   ],
+   "story": {
+    "before": "This patient's orthodontic records from childhood already show a gap on the upper left, where the front tooth, the tooth beside it and the eye tooth should be. Braces kept the space open until the jaw had finished growing.",
+    "feeling": "Growing up with a gap like this can shape how a young person smiles, sometimes for years. Many learn to smile with their mouth closed long before they're old enough to fix it.",
+    "treatment": "The implants were planned on a 3D scan of the jaw. Three implants were placed, one for each missing tooth. After healing, impressions were taken, the color was matched, and three crowns were made.",
+    "after": "The upper left side of the smile is complete for the first time. The new teeth sit in line with the natural ones."
+   },
+   "before": "c07-08.jpg",
+   "after": "c07-12.jpg",
+   "steps": [
+    {
+     "image": "c07-01.jpg",
+     "caption": "Orthodontic records from childhood (photos of the face removed)"
+    },
+    {
+     "image": "c07-02.jpg",
+     "caption": "Childhood X-ray"
+    },
+    {
+     "image": "c07-03.jpg",
+     "caption": "Orthodontic records after braces: space kept open (photos of the face removed)"
+    },
+    {
+     "image": "c07-04.jpg",
+     "caption": "3D scan of the bite"
+    },
+    {
+     "image": "c07-05.jpg",
+     "caption": "Planning X-ray"
+    },
+    {
+     "image": "c07-06.jpg",
+     "caption": "Digital plan for the three implants"
+    },
+    {
+     "image": "c07-07.jpg",
+     "caption": "X-ray: three implants placed"
+    },
+    {
+     "image": "c07-08.jpg",
+     "caption": "Healing caps on the three implants"
+    },
+    {
+     "image": "c07-09.jpg",
+     "caption": "Taking an impression of the implants"
+    },
+    {
+     "image": "c07-10.jpg",
+     "caption": "Matching the color with a shade guide"
+    },
+    {
+     "image": "c07-11.jpg",
+     "caption": "X-ray: three implants with their crowns"
+    },
+    {
+     "image": "c07-12.jpg",
+     "caption": "Finished: teeth together"
+    },
+    {
+     "image": "c07-13.jpg",
+     "caption": "The finished smile"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "treatment": "several-implant-teeth",
+   "title": "Two front teeth, in a demanding spot",
+   "order": 3,
+   "featured": 0,
+   "teeth": [
+    "#9 upper left front tooth",
+    "#10 upper left side tooth"
+   ],
+   "story": {
+    "before": "This patient, in their late thirties, was missing two teeth on the upper left: the front tooth and the one beside it. The bone where the teeth had been had shrunk in both height and width, and the gums were thin. Both make it harder to get a natural-looking result.",
+    "feeling": "Missing two front teeth at this age affects work, dating and everyday confidence. The dentist's notes describe this patient as having high expectations for how the result would look.",
+    "treatment": "Two implants were placed side by side. Impression posts recorded their exact positions, the color was matched to the natural teeth, and two crowns were made to fit.",
+    "after": "Six months later the gums had settled around both crowns, and the front of the smile looks even."
+   },
+   "before": "c08-02.jpg",
+   "after": "c08-07.jpg",
+   "steps": [
+    {
+     "image": "c08-01.jpg",
+     "caption": "Before: the gap in a natural smile"
+    },
+    {
+     "image": "c08-02.jpg",
+     "caption": "Before: two upper left teeth missing"
+    },
+    {
+     "image": "c08-03.jpg",
+     "caption": "Impression posts on both implants"
+    },
+    {
+     "image": "c08-04.jpg",
+     "caption": "Matching the color with a shade guide"
+    },
+    {
+     "image": "c08-05.jpg",
+     "caption": "X-ray: impression posts in place"
+    },
+    {
+     "image": "c08-06.jpg",
+     "caption": "X-ray: the two implants"
+    },
+    {
+     "image": "c08-07.jpg",
+     "caption": "Six months later"
+    },
+    {
+     "image": "c08-08.jpg",
+     "caption": "Six months later: relaxed smile"
+    },
+    {
+     "image": "c08-09.jpg",
+     "caption": "Six months later: full smile"
+    },
+    {
+     "image": "c08-10.jpg",
+     "caption": "Six months later: teeth together"
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "treatment": "single-tooth-implants",
+   "title": "A missing lower front tooth",
+   "order": 6,
+   "featured": 0,
+   "teeth": [
+    "#25 lower right front tooth"
+   ],
+   "story": {
+    "before": "This patient was missing one of the small lower front teeth. The gap shows whenever they talk, and food collects in it.",
+    "feeling": "Lower front teeth are narrow and the bone around them is thin, so a gap here is often left alone for years. It is still the first thing many people notice in their own photos.",
+    "treatment": "A narrow implant was placed in the gap and a gold post attached to it. A small crown was made to match the neighboring teeth.",
+    "after": "The lower front teeth are a complete row again."
+   },
+   "before": "c09-01.jpg",
+   "after": "c09-03.jpg",
+   "steps": [
+    {
+     "image": "c09-01.jpg",
+     "caption": "Before: post on the implant, teeth together"
+    },
+    {
+     "image": "c09-02.jpg",
+     "caption": "Before: lower front teeth, gold post on the implant"
+    },
+    {
+     "image": "c09-03.jpg",
+     "caption": "Finished: teeth together"
+    },
+    {
+     "image": "c09-04.jpg",
+     "caption": "Finished: lower teeth"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "treatment": "single-tooth-implants",
+   "title": "A grey front tooth made bright again",
+   "order": 7,
+   "featured": 0,
+   "teeth": [
+    "#8 upper right front tooth"
+   ],
+   "story": {
+    "before": "This patient's upper right front tooth had an old crown that had turned grey, with a dark line showing at the gum. Next to the natural teeth it looked dull and lifeless.",
+    "feeling": "A discolored front tooth makes people self-conscious, even when the rest of their teeth look fine. Many start smiling with their lips closed.",
+    "treatment": "The tooth was replaced with an implant, placed with the help of a guide so it would sit at the right angle. A new crown was made to match the color of the tooth beside it.",
+    "after": "The new crown matches its partner, and the grey line at the gum is gone."
+   },
+   "before": "c10-01.jpg",
+   "after": "c10-07.jpg",
+   "steps": [
+    {
+     "image": "c10-01.jpg",
+     "caption": "Before: the old crown has turned grey"
+    },
+    {
+     "image": "c10-02.jpg",
+     "caption": "Smile"
+    },
+    {
+     "image": "c10-03.jpg",
+     "caption": "Smile"
+    },
+    {
+     "image": "c10-04.jpg",
+     "caption": "Side view during implant placement"
+    },
+    {
+     "image": "c10-05.jpg",
+     "caption": "New crown, close-up"
+    },
+    {
+     "image": "c10-06.jpg",
+     "caption": "Finished: teeth together"
+    },
+    {
+     "image": "c10-07.jpg",
+     "caption": "The finished front teeth"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "treatment": "single-tooth-implants",
+   "title": "A screw-retained implant crown",
+   "order": 8,
+   "featured": 0,
+   "teeth": [],
+   "story": {
+    "before": "This patient had a single tooth replaced with an implant. The deck has one combined photo of the case.",
+    "feeling": "",
+    "treatment": "The crown and its post were made as one piece, which then screws onto the implant. The small hole on the biting surface is where the screw goes in. Afterwards it is sealed with tooth-colored filling.",
+    "after": "Because the crown screws on rather than being glued, the dentist can take it off later for cleaning or repair without damaging it."
+   },
+   "before": "",
+   "after": "c11-01.jpg",
+   "steps": [
+    {
+     "image": "c11-01.jpg",
+     "caption": "The finished smile, the crown seen from below, and the one-piece crown out of the mouth"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "treatment": "single-tooth-implants",
+   "title": "A side tooth broken down to the root",
+   "order": 9,
+   "featured": 0,
+   "teeth": [
+    "#7 upper right side tooth, next to the front tooth"
+   ],
+   "story": {
+    "before": "The small tooth beside this patient's upper right front tooth had broken off. Only a stained stump was left at the gum.",
+    "feeling": "A broken tooth this far forward shows in every smile, and the sharp edges catch the lip and tongue.",
+    "treatment": "The broken root was removed and an implant placed. While it healed, the patient wore a temporary crown. Then the final crown was made.",
+    "after": "The finished tooth sits in line with the rest of the smile, the same shape and color as its neighbors."
+   },
+   "before": "c12-01.jpg",
+   "after": "c12-07.jpg",
+   "steps": [
+    {
+     "image": "c12-01.jpg",
+     "caption": "Before: the side tooth has broken off"
+    },
+    {
+     "image": "c12-02.jpg",
+     "caption": "Before: close-up of the broken stump"
+    },
+    {
+     "image": "c12-03.jpg",
+     "caption": "The broken root removed"
+    },
+    {
+     "image": "c12-04.jpg",
+     "caption": "The implant healing under its cap"
+    },
+    {
+     "image": "c12-05.jpg",
+     "caption": "X-ray of the implant"
+    },
+    {
+     "image": "c12-06.jpg",
+     "caption": "Temporary crown"
+    },
+    {
+     "image": "c12-07.jpg",
+     "caption": "Final crown"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "treatment": "implant-supported-dentures",
+   "title": "From loose dentures to dentures that stay put",
+   "order": 1,
+   "featured": 0,
+   "teeth": [
+    "Upper all teeth",
+    "Lower all teeth"
+   ],
+   "story": {
+    "before": "This patient had no natural teeth left and was wearing conventional dentures. Over the years the jawbone had shrunk, so the dentures had less and less to hold on to.",
+    "feeling": "Loose dentures slip when you talk and rock when you chew. People in this position often avoid steak, apples and nuts, and some stop eating in front of others altogether.",
+    "treatment": "Four implants were placed in each jaw and joined with a custom metal bar. New dentures were made with clips that snap onto the bars.",
+    "after": "The new dentures stay firmly in place for eating and talking, but still come out for cleaning. The lips and cheeks have support again."
+   },
+   "before": "c13-02.jpg",
+   "after": "c13-11.jpg",
+   "steps": [
+    {
+     "image": "c13-01.jpg",
+     "caption": "Before: without teeth the lips fall inwards"
+    },
+    {
+     "image": "c13-02.jpg",
+     "caption": "Before: the old dentures"
+    },
+    {
+     "image": "c13-03.jpg",
+     "caption": "Before: lower jaw"
+    },
+    {
+     "image": "c13-04.jpg",
+     "caption": "Before: upper jaw"
+    },
+    {
+     "image": "c13-05.jpg",
+     "caption": "Four implants in the lower jaw"
+    },
+    {
+     "image": "c13-06.jpg",
+     "caption": "Four implants in the upper jaw"
+    },
+    {
+     "image": "c13-07.jpg",
+     "caption": "Lower bar connecting the implants"
+    },
+    {
+     "image": "c13-08.jpg",
+     "caption": "Upper bar connecting the implants"
+    },
+    {
+     "image": "c13-09.jpg",
+     "caption": "The new dentures, with the clips that grip the bars"
+    },
+    {
+     "image": "c13-10.jpg",
+     "caption": "X-ray: both bars on their implants"
+    },
+    {
+     "image": "c13-11.jpg",
+     "caption": "The finished teeth"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "treatment": "all-on-x-full-arch-implants",
+   "title": "A whole new smile that stays in",
+   "order": 1,
+   "featured": 0,
+   "teeth": [
+    "Upper all teeth",
+    "Lower all teeth"
+   ],
+   "story": {
+    "before": "This patient's remaining teeth were few, worn and stained, with gaps on both sides. The X-ray shows how little was left to work with.",
+    "feeling": "With teeth like these, eating is uncomfortable and smiling is something you do with your mouth closed. Many people in this position have avoided the dentist for years out of embarrassment.",
+    "treatment": "The failing teeth were replaced with full arches of new teeth, upper and lower. Each arch is built on a metal frame and screwed onto implants. The patient doesn't take them out.",
+    "after": "The \"before\" and \"after\" faces tell the story. It's the same person, now smiling with every tooth showing."
+   },
+   "before": "c14-01.jpg",
+   "after": "c14-10.jpg",
+   "steps": [
+    {
+     "image": "c14-01.jpg",
+     "caption": "Before"
+    },
+    {
+     "image": "c14-02.jpg",
+     "caption": "Before: X-ray"
+    },
+    {
+     "image": "c14-03.jpg",
+     "caption": "The metal frame screwed onto the lower implants"
+    },
+    {
+     "image": "c14-04.jpg",
+     "caption": "The frame before the teeth are added"
+    },
+    {
+     "image": "c14-05.jpg",
+     "caption": "The finished upper teeth"
+    },
+    {
+     "image": "c14-06.jpg",
+     "caption": "Lower frame in place"
+    },
+    {
+     "image": "c14-07.jpg",
+     "caption": "Lower frame from another angle"
+    },
+    {
+     "image": "c14-08.jpg",
+     "caption": "The new teeth in place"
+    },
+    {
+     "image": "c14-09.jpg",
+     "caption": "The new upper teeth"
+    },
+    {
+     "image": "c14-10.jpg",
+     "caption": "After"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "treatment": "implant-supported-dentures",
+   "title": "Dentures anchored on bars",
+   "order": 2,
+   "featured": 8,
+   "teeth": [
+    "Upper all teeth",
+    "Lower all teeth"
+   ],
+   "story": {
+    "before": "This patient had no teeth left in either jaw. Dentures that just rest on the gums tend to move around more every year.",
+    "feeling": "People with loose dentures often worry about them slipping mid-sentence or mid-meal, and many give up foods they love.",
+    "treatment": "Four implants were placed in each jaw. A test frame checked that they lined up perfectly. Then a metal bar was made for each jaw, and the dentures were built to clip onto the bars.",
+    "after": "A full, natural-looking set of teeth that stays in place, with the confidence to eat and laugh without thinking about it."
+   },
+   "before": "c15-01.jpg",
+   "after": "c15-07.jpg",
+   "steps": [
+    {
+     "image": "c15-01.jpg",
+     "caption": "Before: four implants in the upper jaw"
+    },
+    {
+     "image": "c15-02.jpg",
+     "caption": "Four implants in the lower jaw"
+    },
+    {
+     "image": "c15-03.jpg",
+     "caption": "Test frame checking that the implants line up"
+    },
+    {
+     "image": "c15-04.jpg",
+     "caption": "Bar connecting the implants"
+    },
+    {
+     "image": "c15-05.jpg",
+     "caption": "Lower bar in place"
+    },
+    {
+     "image": "c15-06.jpg",
+     "caption": "The dentures, with the clips that grip the bars"
+    },
+    {
+     "image": "c15-07.jpg",
+     "caption": "The finished teeth"
+    },
+    {
+     "image": "c15-08.jpg",
+     "caption": "After"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "treatment": "implant-supported-dentures",
+   "title": "Teeth that click into place",
+   "order": 3,
+   "featured": 0,
+   "teeth": [
+    "Upper all teeth",
+    "Lower all teeth"
+   ],
+   "story": {
+    "before": "This patient had no teeth. Without teeth to hold them up, the lips and cheeks had begun to fall in, which makes a face look older than it is.",
+    "feeling": "Going without teeth limits what a person can eat and changes how they speak. Many people stop going out to eat with friends.",
+    "treatment": "Implants were placed in the lower jaw and connected with a metal bar. The patient tried in a wax model of the new teeth to approve the look before anything was made final. The finished dentures clip onto the bar.",
+    "after": "A full set of teeth with real support. The lips sit forward again and the smile reaches the eyes."
+   },
+   "before": "c16-01.jpg",
+   "after": "c16-08.jpg",
+   "steps": [
+    {
+     "image": "c16-01.jpg",
+     "caption": "Before: no teeth, implants in the lower jaw"
+    },
+    {
+     "image": "c16-02.jpg",
+     "caption": "Before: the lips without teeth"
+    },
+    {
+     "image": "c16-03.jpg",
+     "caption": "Wax try-in of the new teeth"
+    },
+    {
+     "image": "c16-04.jpg",
+     "caption": "Checking the look of the wax try-in"
+    },
+    {
+     "image": "c16-05.jpg",
+     "caption": "Bar connecting the lower implants"
+    },
+    {
+     "image": "c16-06.jpg",
+     "caption": "The lower denture, with the clips that grip the bar"
+    },
+    {
+     "image": "c16-07.jpg",
+     "caption": "The finished upper and lower dentures"
+    },
+    {
+     "image": "c16-08.jpg",
+     "caption": "The finished teeth"
+    },
+    {
+     "image": "c16-09.jpg",
+     "caption": "After"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "treatment": "dentures-and-partials",
+   "title": "A full upper denture and a lower partial",
+   "order": 1,
+   "featured": 5,
+   "teeth": [
+    "Upper all teeth",
+    "Lower several back teeth"
+   ],
+   "story": {
+    "before": "This patient had only a few broken upper teeth left, and gaps in the lower jaw. With their lips relaxed, almost no teeth show at all.",
+    "feeling": "With so few teeth, smiling and eating both become hard. People in this situation often cover their mouth when they laugh.",
+    "treatment": "No implants this time. The patient was given a full upper denture and a lower partial denture that clips onto their remaining lower teeth.",
+    "after": "A bright, even smile that shows teeth again, done without surgery."
+   },
+   "before": "c17-02.jpg",
+   "after": "c17-05.jpg",
+   "steps": [
+    {
+     "image": "c17-01.jpg",
+     "caption": "Before"
+    },
+    {
+     "image": "c17-02.jpg",
+     "caption": "Before: almost no teeth show"
+    },
+    {
+     "image": "c17-03.jpg",
+     "caption": "Before: the remaining teeth"
+    },
+    {
+     "image": "c17-04.jpg",
+     "caption": "New upper denture and a lower partial with clasps"
+    },
+    {
+     "image": "c17-05.jpg",
+     "caption": "After: the new smile"
+    },
+    {
+     "image": "c17-06.jpg",
+     "caption": "After: close-up"
+    },
+    {
+     "image": "c17-07.jpg",
+     "caption": "After"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "treatment": "implant-supported-dentures",
+   "title": "A lower denture that snaps onto implants",
+   "order": 4,
+   "featured": 0,
+   "teeth": [
+    "Upper all teeth",
+    "Lower all teeth"
+   ],
+   "story": {
+    "before": "This patient's teeth were worn, stained and failing, and the jaw underneath was losing bone. A lower denture on its own would have little to grip.",
+    "feeling": "A loose lower denture is one of the most common complaints in dentistry. It lifts when you talk and slides when you chew.",
+    "treatment": "Four implants were placed in the lower jaw, each with a small snap fitting on top. The new lower denture clicks onto them. The upper denture rests on the palate as usual.",
+    "after": "A fresh, natural-looking smile, and a lower denture that stays where it should."
+   },
+   "before": "c18-01.jpg",
+   "after": "c18-08.jpg",
+   "steps": [
+    {
+     "image": "c18-01.jpg",
+     "caption": "Before: worn, failing teeth"
+    },
+    {
+     "image": "c18-02.jpg",
+     "caption": "Before: lips relaxed"
+    },
+    {
+     "image": "c18-03.jpg",
+     "caption": "Upper jaw"
+    },
+    {
+     "image": "c18-04.jpg",
+     "caption": "Lower jaw"
+    },
+    {
+     "image": "c18-05.jpg",
+     "caption": "Four implants with snap fittings in the lower jaw"
+    },
+    {
+     "image": "c18-06.jpg",
+     "caption": "Ready for the final impression"
+    },
+    {
+     "image": "c18-07.jpg",
+     "caption": "The new dentures. The lower one snaps onto the implants"
+    },
+    {
+     "image": "c18-08.jpg",
+     "caption": "The finished teeth"
+    },
+    {
+     "image": "c18-09.jpg",
+     "caption": "After: the new smile"
+    },
+    {
+     "image": "c18-10.jpg",
+     "caption": "After"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "treatment": "all-on-x-full-arch-implants",
+   "title": "Worn-down teeth replaced with a full set",
+   "order": 2,
+   "featured": 0,
+   "teeth": [
+    "Upper all teeth",
+    "Lower all teeth"
+   ],
+   "story": {
+    "before": "This patient's teeth were worn, chipped and missing in places, the kind of damage often caused by years of grinding. The remaining teeth were yellowed and uneven.",
+    "feeling": "Teeth worn this far make chewing harder. The smile also starts to look older than the person feels.",
+    "treatment": "The failing teeth were removed and the gums allowed to heal. New full arches were made from zirconia, a very strong, tooth-colored ceramic that stands up to grinding. They are screwed onto implants.",
+    "after": "A bright, even set of teeth that stays in and is built to last."
+   },
+   "before": "c19-03.jpg",
+   "after": "c19-09.jpg",
+   "steps": [
+    {
+     "image": "c19-01.jpg",
+     "caption": "Before"
+    },
+    {
+     "image": "c19-02.jpg",
+     "caption": "Before: smiling"
+    },
+    {
+     "image": "c19-03.jpg",
+     "caption": "Before: worn, broken and missing teeth"
+    },
+    {
+     "image": "c19-04.jpg",
+     "caption": "Before: teeth together"
+    },
+    {
+     "image": "c19-05.jpg",
+     "caption": "Upper jaw after the old teeth were removed"
+    },
+    {
+     "image": "c19-06.jpg",
+     "caption": "Healing before the new teeth"
+    },
+    {
+     "image": "c19-07.jpg",
+     "caption": "The new zirconia teeth, upper and lower"
+    },
+    {
+     "image": "c19-08.jpg",
+     "caption": "The underside, where they screw onto the implants"
+    },
+    {
+     "image": "c19-09.jpg",
+     "caption": "The finished teeth"
+    },
+    {
+     "image": "c19-10.jpg",
+     "caption": "After"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "treatment": "all-on-x-full-arch-implants",
+   "title": "Missing and failing teeth replaced",
+   "order": 3,
+   "featured": 6,
+   "teeth": [
+    "Upper all teeth"
+   ],
+   "story": {
+    "before": "This patient had missing and failing teeth, with dark gaps on both sides of the smile and old metal fillings showing.",
+    "feeling": "Gaps at the sides of a smile make it look narrow and broken. Chewing on the back teeth becomes a careful, one-sided job.",
+    "treatment": "Six implants were placed in the upper jaw, and a full arch of new upper teeth was screwed onto them.",
+    "after": "Compare the two smiles: the gaps are gone, the smile is full from side to side, and the teeth are an even, natural shade."
+   },
+   "before": "c20-01.jpg",
+   "after": "c20-07.jpg",
+   "steps": [
+    {
+     "image": "c20-01.jpg",
+     "caption": "Before: missing teeth at both sides"
+    },
+    {
+     "image": "c20-02.jpg",
+     "caption": "Before: X-ray"
+    },
+    {
+     "image": "c20-03.jpg",
+     "caption": "Before: lower jaw"
+    },
+    {
+     "image": "c20-04.jpg",
+     "caption": "Before: upper jaw"
+    },
+    {
+     "image": "c20-05.jpg",
+     "caption": "Six implants ready for the new teeth"
+    },
+    {
+     "image": "c20-06.jpg",
+     "caption": "X-ray: implants in place"
+    },
+    {
+     "image": "c20-07.jpg",
+     "caption": "After: the new smile"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "treatment": "all-on-x-full-arch-implants",
+   "title": "A smile rebuilt from a few remaining teeth",
+   "order": 4,
+   "featured": 0,
+   "teeth": [
+    "Upper all teeth"
+   ],
+   "story": {
+    "before": "This patient had only a handful of teeth left, and most of those were broken down to the gum. The upper jaw had just a few scattered teeth.",
+    "feeling": "With so few teeth, most foods are off the table, and smiling openly feels impossible. The \"before\" photo shows a patient laughing through it anyway.",
+    "treatment": "Six implants were placed in the upper jaw. A full arch of zirconia teeth, a very strong tooth-colored ceramic with pink gum built in, was made to screw onto them.",
+    "after": "The \"after\" photo is the same laugh, now with a full set of teeth."
+   },
+   "before": "c21-02.jpg",
+   "after": "c21-09.jpg",
+   "steps": [
+    {
+     "image": "c21-01.jpg",
+     "caption": "Before"
+    },
+    {
+     "image": "c21-02.jpg",
+     "caption": "Before: broken-down front teeth"
+    },
+    {
+     "image": "c21-03.jpg",
+     "caption": "Before: upper jaw"
+    },
+    {
+     "image": "c21-04.jpg",
+     "caption": "Before: lower jaw"
+    },
+    {
+     "image": "c21-05.jpg",
+     "caption": "Six implants in place"
+    },
+    {
+     "image": "c21-06.jpg",
+     "caption": "The new zirconia teeth"
+    },
+    {
+     "image": "c21-07.jpg",
+     "caption": "The new teeth from below"
+    },
+    {
+     "image": "c21-08.jpg",
+     "caption": "In place, seen from below"
+    },
+    {
+     "image": "c21-09.jpg",
+     "caption": "The finished teeth"
+    },
+    {
+     "image": "c21-10.jpg",
+     "caption": "After"
+    }
+   ]
+  },
+  {
+   "id": "w01",
+   "treatment": "several-implant-teeth",
+   "title": "Two missing side teeth replaced with implant crowns",
+   "order": 4,
+   "featured": 0,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w01-before.jpg",
+   "after": "w01-after.jpg",
+   "steps": []
+  },
+  {
+   "id": "w02",
+   "treatment": "all-on-x-full-arch-implants",
+   "title": "A full lower arch of teeth fixed on implants",
+   "order": 5,
+   "featured": 0,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w02-before.jpg",
+   "after": "w02-after.jpg",
+   "steps": []
+  },
+  {
+   "id": "w03",
+   "treatment": "bonding",
+   "title": "A broken front tooth rebuilt",
+   "order": 1,
+   "featured": 7,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w03-before.jpg",
+   "after": "w03-after.jpg",
+   "steps": []
+  },
+  {
+   "id": "w04",
+   "treatment": "bonding",
+   "title": "A chipped front tooth repaired",
+   "order": 2,
+   "featured": 0,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w04-before.jpg",
+   "after": "w04-after.jpg",
+   "steps": []
+  },
+  {
+   "id": "w05",
+   "treatment": "veneers",
+   "title": "Two front teeth reshaped with porcelain veneers",
+   "order": 1,
+   "featured": 2,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w05-before.jpg",
+   "after": "w05-after.jpg",
+   "steps": []
+  },
+  {
+   "id": "w06",
+   "treatment": "crowns",
+   "title": "Two broken-down front teeth crowned",
+   "order": 1,
+   "featured": 3,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w06-before.jpg",
+   "after": "w06-after.jpg",
+   "steps": []
+  },
+  {
+   "id": "w07",
+   "treatment": "all-on-x-full-arch-implants",
+   "title": "Worn, crowded teeth replaced with full upper and lower arches",
+   "order": 6,
+   "featured": 0,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w07-before.jpg",
+   "after": "w07-after.jpg",
+   "steps": []
+  },
+  {
+   "id": "w12",
+   "treatment": "full-mouth-restoration",
+   "title": "Worn and decayed teeth rebuilt, top and bottom",
+   "order": 1,
+   "featured": 1,
+   "teeth": [],
+   "story": {
+    "before": "",
+    "feeling": "",
+    "treatment": "",
+    "after": ""
+   },
+   "before": "w12-before.jpg",
+   "after": "w12-after.jpg",
+   "steps": []
+  }
+ ]
+}

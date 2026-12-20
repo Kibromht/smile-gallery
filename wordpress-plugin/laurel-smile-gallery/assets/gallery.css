@@ -1,0 +1,134 @@
+/* Laurel Smile Gallery. Fonts come from the theme. Every class starts with lsg-.
+   Change the two colours from the theme with --lsg-accent and --lsg-dark. */
+.lsg, .lsg-dialog {
+  --lsg-accent: #f46456;
+  --lsg-accent-hover: #e2503f;
+  --lsg-dark: #454545;
+  --lsg-on-accent: #ffffff;
+  --lsg-text: inherit;
+  --lsg-muted: #6b6b6b;
+  --lsg-panel: #f3f3f3;
+  --lsg-border: #e5e7eb;
+  --lsg-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  --lsg-radius: 6px;
+  --lsg-radius-btn: 4px;
+}
+.lsg { container-type: inline-size; } /* the gallery adapts to the width it is given, not the window */
+.lsg *, .lsg-dialog * { box-sizing: border-box; }
+.lsg img, .lsg-dialog img { display: block; max-width: 100%; height: auto; }
+.lsg button, .lsg-dialog button, .lsg select { font: inherit; letter-spacing: normal; text-transform: none; box-shadow: none; margin: 0; }
+.lsg :focus-visible, .lsg-dialog :focus-visible { outline: 2px solid var(--lsg-accent); outline-offset: 3px; }
+
+/* Menu beside the cases (stacks on narrow screens) */
+.lsg .lsg-layout { display: grid; grid-template-columns: 260px minmax(0, 960px); gap: 48px; justify-content: center; }
+.lsg .lsg-layout.lsg-no-menu { grid-template-columns: minmax(0, 960px); }
+.lsg .lsg-menu { position: sticky; top: 24px; align-self: start; padding-top: 36px; display: grid; gap: 8px; }
+.lsg .lsg-menu label { font-weight: 700; font-size: 18px; line-height: 1.2; }
+.lsg .lsg-select { width: 100%; appearance: none; -webkit-appearance: none; border: 2px solid var(--lsg-accent); border-radius: var(--lsg-radius-btn); background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center / 18px; padding: 10px 40px 10px 14px; font-weight: 600; font-size: 16px; color: inherit; cursor: pointer; height: auto; }
+
+.lsg .lsg-main { min-width: 0; padding-bottom: 32px; }
+.lsg .lsg-block { padding-top: 36px; }
+.lsg .lsg-view-featured .lsg-block + .lsg-block { border-top: 1px solid var(--lsg-border); }
+.lsg .lsg-block-head { text-align: center; margin-bottom: 20px; }
+.lsg .lsg-block-head h2 { margin: 0; font-weight: 700; font-size: 36px; line-height: 1.2; }
+.lsg .lsg-dots { display: block; margin-top: 8px; font-weight: 700; font-size: 14px; line-height: 1; letter-spacing: 1px; }
+.lsg .lsg-row { padding: 0 0 32px; }
+.lsg .lsg-view-list .lsg-row { padding-top: 28px; }
+.lsg .lsg-view-list .lsg-row + .lsg-row { border-top: 1px solid var(--lsg-border); }
+.lsg .lsg-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.lsg .lsg-pair.lsg-single { grid-template-columns: minmax(0, 448px); justify-content: center; }
+.lsg .lsg-side { display: grid; justify-items: center; gap: 10px; }
+.lsg .lsg-photo, .lsg-dialog .lsg-photo { display: block; width: 100%; aspect-ratio: 3 / 2; padding: 0; border: 0; background: none; border-radius: var(--lsg-radius); overflow: hidden; box-shadow: var(--lsg-shadow); cursor: pointer; }
+.lsg .lsg-photo img, .lsg-dialog .lsg-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 250ms; }
+.lsg .lsg-photo:hover img { transform: scale(1.02); }
+.lsg .lsg-btn { border: 0; background: var(--lsg-accent); color: var(--lsg-on-accent); font-weight: 700; font-size: 17px; line-height: 1; padding: 15px 34px; border-radius: var(--lsg-radius-btn); cursor: pointer; transition: background 150ms; }
+.lsg .lsg-btn:hover { background: var(--lsg-accent-hover); color: var(--lsg-on-accent); }
+.lsg .lsg-line { margin: 20px 0 0; text-align: center; font-size: 20px; }
+.lsg .lsg-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 18px; }
+.lsg .lsg-act { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 22px; border: 2px solid; border-radius: var(--lsg-radius-btn); background: #fff; font-weight: 700; font-size: 16px; line-height: 1.2; text-decoration: none; cursor: pointer; transition: background 150ms, color 150ms; }
+.lsg .lsg-act svg { width: 18px; height: 18px; flex: none; }
+.lsg .lsg-act-steps { border-color: var(--lsg-accent); color: var(--lsg-accent); }
+.lsg .lsg-act-steps:hover { background: var(--lsg-accent); color: var(--lsg-on-accent); }
+.lsg .lsg-act-more { border-color: var(--lsg-dark); color: var(--lsg-dark); }
+.lsg .lsg-act-more:hover { background: var(--lsg-dark); color: #fff; }
+.lsg .lsg-empty { padding: 36px 0; text-align: center; }
+.lsg .lsg-note { max-width: 960px; margin: 0 auto; padding: 24px 0 8px; text-align: center; color: var(--lsg-muted); font-size: 14px; border-top: 1px solid var(--lsg-border); }
+.lsg .lsg-note p { margin: 0; }
+
+/* Step-by-step pop-up */
+.lsg-dialog { border: 0; padding: 0; background: transparent; color: #222; max-width: none; max-height: none; }
+.lsg-dialog::backdrop { background: rgba(0, 0, 0, 0.55); }
+.lsg-case { width: min(1100px, calc(100vw - 48px)); max-height: calc(100vh - 48px); overflow: auto; background: #fff; border-radius: 8px; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3); }
+.lsg-case[open] .lsg-case-inner { animation: lsg-grow 180ms ease-out; }
+@keyframes lsg-grow { from { opacity: 0; transform: translateY(8px); } }
+.lsg-case-head { position: sticky; top: 0; z-index: 2; background: var(--lsg-dark); color: #fff; display: flex; align-items: center; gap: 16px; padding: 18px 28px; }
+.lsg-case-head .lsg-grow { flex: 1; text-align: center; padding-left: 44px; }
+.lsg-case-head .lsg-kind { font-weight: 600; font-size: 15px; opacity: 0.85; }
+.lsg-case-head h2 { margin: 2px 0 0; font-weight: 700; font-size: 30px; line-height: 1.2; color: #fff; }
+.lsg-dialog .lsg-close { width: 44px; height: 44px; border-radius: var(--lsg-radius-btn); border: 0; background: rgba(255, 255, 255, 0.12); color: #fff; display: grid; place-items: center; cursor: pointer; flex: none; padding: 0; }
+.lsg-dialog .lsg-close:hover { background: rgba(255, 255, 255, 0.24); }
+.lsg-dialog .lsg-close svg { width: 22px; height: 22px; }
+.lsg-case-body { padding: 28px 32px 36px; display: grid; gap: 32px; }
+.lsg-teeth { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; font-size: 16px; }
+.lsg-teeth b { color: var(--lsg-accent); font-weight: 700; margin-right: 4px; }
+.lsg-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.lsg-compare.lsg-single { grid-template-columns: minmax(0, 560px); justify-content: center; }
+.lsg-compare .lsg-side { display: grid; justify-items: center; gap: 10px; }
+.lsg-compare .lsg-photo { cursor: zoom-in; }
+.lsg-label { background: var(--lsg-accent); color: var(--lsg-on-accent); font-weight: 700; font-size: 17px; line-height: 1; padding: 13px 30px; border-radius: var(--lsg-radius-btn); }
+.lsg-story { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.lsg-beat { background: var(--lsg-panel); border-radius: var(--lsg-radius); padding: 18px 22px; }
+.lsg-beat h3 { margin: 0 0 6px; font-weight: 700; font-size: 15px; line-height: 1.2; text-transform: uppercase; letter-spacing: 0.05em; color: var(--lsg-accent); }
+.lsg-beat p { margin: 0; font-size: 17px; line-height: 1.55; }
+.lsg-beat.lsg-feel p { font-style: italic; }
+.lsg-journey h3 { margin: 0 0 18px; text-align: center; font-weight: 700; font-size: 28px; line-height: 1.2; }
+.lsg-steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.lsg-dialog .lsg-step { text-align: center; padding: 0; border: 0; background: none; color: inherit; cursor: zoom-in; display: grid; gap: 8px; }
+.lsg-step .lsg-photo { position: relative; }
+.lsg-step .lsg-num { position: absolute; top: 8px; left: 8px; z-index: 1; min-width: 28px; height: 28px; padding: 0 8px; border-radius: 999px; display: grid; place-items: center; font-weight: 700; font-size: 14px; line-height: 1; background: var(--lsg-accent); color: #fff; }
+.lsg-step p { margin: 0; font-size: 15px; line-height: 1.4; }
+
+/* Photo viewer */
+.lsg-lightbox { width: 100vw; height: 100vh; }
+.lsg-lightbox::backdrop { background: rgba(30, 30, 30, 0.95); }
+.lsg-lb { width: 100vw; height: 100vh; background: rgba(30, 30, 30, 0.95); display: grid; grid-template-rows: auto 1fr auto; padding: 24px; gap: 16px; color: #fff; }
+.lsg-lb-top { display: flex; align-items: center; gap: 16px; }
+.lsg-lb-top .lsg-count { font-weight: 600; flex: 1; color: rgba(255, 255, 255, 0.85); }
+.lsg-lb-stage { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px; min-height: 0; }
+.lsg-lb-stage img { max-width: 100%; max-height: calc(100vh - 180px); width: auto; margin: 0 auto; border-radius: var(--lsg-radius); }
+.lsg-lb-caption { text-align: center; font-size: 18px; color: rgba(255, 255, 255, 0.92); }
+.lsg-dialog .lsg-arrow { width: 52px; height: 52px; border-radius: var(--lsg-radius-btn); border: 0; background: var(--lsg-accent); color: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; }
+.lsg-dialog .lsg-arrow:hover { background: var(--lsg-accent-hover); }
+.lsg-dialog .lsg-arrow:disabled { background: rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.3); cursor: default; }
+.lsg-dialog .lsg-arrow svg { width: 24px; height: 24px; }
+
+/* Narrow column (or phone): the menu goes above the cases */
+@container (max-width: 960px) {
+  .lsg .lsg-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .lsg .lsg-menu { position: static; padding-top: 24px; max-width: 420px; width: 100%; justify-self: center; }
+}
+@container (max-width: 560px) {
+  .lsg .lsg-block-head h2 { font-size: 28px; }
+  .lsg .lsg-pair { gap: 12px; }
+  .lsg .lsg-btn { font-size: 15px; padding: 12px 22px; }
+  .lsg .lsg-line { font-size: 18px; }
+}
+@media (max-width: 1100px) {
+  .lsg-story { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .lsg-compare { gap: 12px; }
+  .lsg-label { font-size: 15px; padding: 12px 22px; }
+  .lsg-case { width: 100vw; max-height: 100vh; border-radius: 0; }
+  .lsg-case-head { padding: 14px 16px; }
+  .lsg-case-head .lsg-grow { padding-left: 0; text-align: left; }
+  .lsg-case-head h2 { font-size: 22px; }
+  .lsg-case-body { padding: 20px 16px 28px; gap: 24px; }
+  .lsg-steps { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .lsg-lb { padding: 12px; }
+  .lsg-lb-stage { grid-template-columns: 1fr; }
+  .lsg-lb-stage .lsg-arrow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lsg *, .lsg-dialog * { transition: none !important; animation: none !important; }
+}
